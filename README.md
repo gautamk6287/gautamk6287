@@ -72,8 +72,8 @@ Engineering Student | Aspiring Software Engineer | AI & ML Enthusiast
 
 | Project | Technology | Status |
 |---------|------------|--------|
-| Python Learning Journey | Python | In Progress |
-| Internship Financial Dashboard | Python | In Progress |
+| [Python Learning Journey](https://github.com/gautamk6287/python-learning-journey) | Python | In Progress |
+| [Internship Financial Dashboard](https://github.com/gautamk6287/python-learning-journey/blob/main/01-python-basics.ipynb) | Python | Completed |
 | Student Profile Program | Python | Completed |
 | Salary Increment Calculator | Python | Completed |
 | Internship Eligibility Checker | Python | Completed |
