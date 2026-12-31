@@ -56,7 +56,7 @@ Engineering Student | Aspiring Software Engineer | AI & ML Enthusiast
 - [x] Python Syntax and Comments
 - [x] Variables and Naming Conventions
 - [x] Basic Data Types
-- [ ] Python Operators
+- [x] Python Operators
 - [ ] Python Collections
 - [ ] Conditional Statements and Loops
 - [ ] Functions and Object-Oriented Programming
@@ -74,6 +74,7 @@ Engineering Student | Aspiring Software Engineer | AI & ML Enthusiast
 |---------|------------|--------|
 | [Python Learning Journey](https://github.com/gautamk6287/python-learning-journey) | Python | In Progress |
 | [Internship Financial Dashboard](https://github.com/gautamk6287/python-learning-journey/blob/main/01_data_types_keywords_variables.ipynb) | Python | Completed |
+| [Monthly Budget Calculator](https://github.com/gautamk6287/python-learning-journey/blob/main/02_operators.ipynb) | Python | Completed |
 | Student Profile Program | Python | Completed |
 | Salary Increment Calculator | Python | Completed |
 | Internship Eligibility Checker | Python | Completed |
